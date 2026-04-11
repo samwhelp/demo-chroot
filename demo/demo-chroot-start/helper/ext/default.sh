@@ -1,3 +1,3 @@
 
 
-DEFAULT_CHROOT_DIR_PATH="../rootfs"
+DEFAULT_CHROOT_DIR_PATH="rootfs"
